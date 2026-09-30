@@ -158,7 +158,7 @@ class GroqProvider(BaseAIProvider):
     async def generate(
         self,
         prompt: str,
-        model: str = "llama2-70b-4096",
+        model: str = "llama-3.1-70b-versatile",
         max_tokens: int = 1000,
         temperature: float = 0.7,
         **kwargs
@@ -224,7 +224,7 @@ class GroqProvider(BaseAIProvider):
         return "llama-3.1-70b-versatile"
     
     def get_available_models(self) -> List[str]:
-        return ["llama-3.1-70b-versatile", "llama-3.1-8b-instant", "mixtral-8x7b-32768"]
+        return ["llama-3.3-70b-versatile", "llama-3.1-70b-versatile", "llama-3.1-8b-instant"]
 
 
 class DeepSeekProvider(BaseAIProvider):
